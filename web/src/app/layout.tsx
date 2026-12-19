@@ -13,6 +13,9 @@ export const metadata: Metadata = {
     locale: "ko_KR",
     siteName: "PDF·이미지 스튜디오",
   },
+  verification: {
+    google: "2XiZVIMaTlvqy2yl8ekmTR9_Ja0qOdhzS90-oYXXeqA",
+  },
 };
 
 export default function RootLayout({
